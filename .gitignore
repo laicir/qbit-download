@@ -1,0 +1,10 @@
+build/
+dist/
+__pycache__/
+*.pyc
+.vs/
+qbittorrent-plugins/
+qbittorrent-plugins.zip
+*.exe
+.env
+venv/
