@@ -1,0 +1,18 @@
+# This file is in the public domain; license doesn't matter, therefore no license
+# License for all files in this tree.
+[build-system]
+requires = [
+    "setuptools>=61",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qbittorrent-plugin-downloader"
+version = "0.2.0"
+description = "Download QBittorrent plugin files and package them into a zip archive"
+requires-python = ">=3.8"
+
+[tool.pytest.ini_options]
+testpaths = [
+    "tests",
+]
